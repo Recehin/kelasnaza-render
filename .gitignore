@@ -3,3 +3,8 @@ renders/*
 !renders/.gitkeep
 props.json
 .DS_Store
+# Audio VO lokal tidak masuk repo publik
+local-audio/
+public/local-audio/
+# Aset biner lokal; versi publiknya data URI di src/poses.ts & src/fonts.ts
+public/
