@@ -1,0 +1,5 @@
+node_modules/
+renders/*
+!renders/.gitkeep
+props.json
+.DS_Store
