@@ -69,7 +69,7 @@ jobs:
           PROBLEM: ${{ inputs.problem || '1/2 + 1/3 = ?' }}
           WRONG_ANSWER: ${{ inputs.wrong_answer || 'Bukan 2/5!' }}
           ANSWER: ${{ inputs.answer || '5/6' }}
-          EXPLANATION: ${{ inputs.explanation || 'Samakan penyebutnya dulu: 3/6 + 2/6 = 5/6.' }}
+          EXPLANATION: "${{ inputs.explanation || 'Samakan penyebutnya dulu: 3/6 + 2/6 = 5/6.' }}"
         run: |
           node <<'NODE'
           const fs = require('node:fs');
